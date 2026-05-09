@@ -1,0 +1,8 @@
+print("Please enter the designated birthday dates you'd like to keep")
+print("Enter the dates in the format Day/Month/Year")
+birthday1 = str(input("First Birthday Date: "))
+birthday2 = str(input("Second Birthday Date: "))
+birthday3 = str(input("Third Birthday Date: "))
+birthday4 = str(input("Fourth Birthday Date: "))
+birthday5 = str(input("Fifth Birthday Date: "))
+print("The dates you entered in order are: ", birthday1 ,",", birthday2 ,",", birthday3 ,",", birthday4 ,",", birthday5)
